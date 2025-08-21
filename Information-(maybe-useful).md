@@ -1,27 +1,27 @@
-# PowerVR SGX5 mainline
+## PowerVR SGX5 mainline
 
 https://github.com/openpvrsgx-devgroup/linux_openpvrsgx
 
-# PlayStation Vita Wiki
+## PlayStation Vita Wiki
 
 https://wiki.henkaku.xyz/vita/Main_Page
 
-## GPU info
+### GPU info
 
 https://wiki.henkaku.xyz/vita/GPU
 
-## SGX543 instruction set
+### SGX543 instruction set
 
 https://wiki.henkaku.xyz/vita/SGX543
 
-# PS Vita Shader Disassembler
+## PS Vita Shader Disassembler
 
 https://github.com/Vita3K/Vita3K/tree/master/vita3k/shader/src
 
-# Reversing GXP shader binaries
+## Reversing GXP shader binaries
 
 https://github.com/motoharu-gosuto/psvgxp
 
-# PowerVR SGX540 Reverse Engineering
+## PowerVR SGX540 Reverse Engineering
 
 https://codeberg.org/Garnet/sgx540-reversing (mirror: https://github.com/external-mirrors/sgx540-reversing)
