@@ -2,7 +2,7 @@
 
 https://github.com/openpvrsgx-devgroup/linux_openpvrsgx
 
-### this code based on
+### this code is based on
 
 https://git.ti.com/cgit/graphics/omap5-sgx-ddk-linux (mirror: https://github.com/external-mirrors/omap5-sgx-ddk-linux)
 
