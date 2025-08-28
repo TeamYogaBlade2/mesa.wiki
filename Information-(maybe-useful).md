@@ -14,7 +14,7 @@ https://wiki.henkaku.xyz/vita/Main_Page
 
 https://wiki.henkaku.xyz/vita/GPU
 
-### SGX543 instruction set
+### SGX543MP4+ instruction set
 
 https://wiki.henkaku.xyz/vita/SGX543
 
