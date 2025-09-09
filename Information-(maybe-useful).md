@@ -29,3 +29,7 @@ https://github.com/motoharu-gosuto/psvgxp
 ## PowerVR SGX540 Reverse Engineering
 
 https://codeberg.org/Garnet/sgx540-reversing (mirror: https://github.com/external-mirrors/sgx540-reversing)
+
+## Mesa for PowerVR SGX
+
+https://github.com/mobiaqua/mesa-sgx
