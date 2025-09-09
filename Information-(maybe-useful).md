@@ -33,3 +33,5 @@ https://codeberg.org/Garnet/sgx540-reversing (mirror: https://github.com/externa
 ## Mesa for PowerVR SGX
 
 https://github.com/mobiaqua/mesa-sgx
+
+https://gitlab.freedesktop.org/StaticRocket/mesa
