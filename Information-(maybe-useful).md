@@ -37,3 +37,11 @@ https://github.com/mobiaqua/mesa-sgx
 https://gitlab.freedesktop.org/StaticRocket/mesa (mirror: https://github.com/external-mirrors/mesa-powervr/tree/powervr/24.0.1)
 
 https://github.com/xc-racer99/mesa-pvr (https://gitlab.com/postmarketOS/pmaports/-/merge_requests/1868)
+
+## IDK...
+
+https://git.yoctoproject.org/meta-ti/tree/meta-ti-bsp/recipes-graphics/mesa?h=scarthgap
+
+## Getting the builtin img gpu working from scratch
+
+https://forum.rvspace.org/t/getting-the-builtin-img-gpu-working-from-scratch/2518/3
