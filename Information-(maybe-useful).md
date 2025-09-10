@@ -45,3 +45,17 @@ https://git.yoctoproject.org/meta-ti/tree/meta-ti-bsp/recipes-graphics/mesa?h=sc
 ## Getting the builtin img gpu working from scratch
 
 https://forum.rvspace.org/t/getting-the-builtin-img-gpu-working-from-scratch/2518/3
+
+## [WARN] PowerVR SGX 3D driver source code leaked
+
+**YOU MUST NOT READ THE LEAKED SOURCE CODE!!!!!**
+
+Leaked source code is not GPL or other free license.
+
+If you read it, you will not be able to join in this project for the rest of your life.
+
+### News links
+
+hxxps://www.reddit.com/r/linux/comments/2n1f1e/arm_powervr_sgx_full_3d_driver_source_code/
+
+https://libv.livejournal.com/26972.html
