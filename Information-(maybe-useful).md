@@ -59,3 +59,7 @@ If you read it, you will not be able to join in this project for the rest of you
 hxxps://www.reddit.com/r/linux/comments/2n1f1e/arm_powervr_sgx_full_3d_driver_source_code/
 
 https://libv.livejournal.com/26972.html
+
+## TI official
+
+https://software-dl.ti.com/processor-sdk-linux/esd/docs/05_01_00_11/linux/Foundational_Components_Graphics.html
