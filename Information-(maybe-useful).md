@@ -67,3 +67,7 @@ https://software-dl.ti.com/processor-sdk-linux/esd/docs/05_01_00_11/linux/Founda
 ## Reverse engineered datasheet for PowerVR SGX GPU's
 
 https://github.com/xuguizhou/PVRSGX_hwdoc
+
+## Small syscall wrapper inspired by freedreno but for PowerVR SGX.
+
+https://github.com/Alucowie/telltile
