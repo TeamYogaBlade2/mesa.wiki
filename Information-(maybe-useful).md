@@ -71,3 +71,15 @@ https://github.com/xuguizhou/PVRSGX_hwdoc
 ## Small syscall wrapper inspired by freedreno but for PowerVR SGX.
 
 https://github.com/Alucowie/telltile
+
+## pmOS issue
+
+https://gitlab.com/postmarketOS/pmaports/-/issues/262
+
+### Wayland utilizing Android GPU drivers on glibc based systems, Part 1
+
+https://mer-project.blogspot.com/2013/04/wayland-utilizing-android-gpu-drivers.html
+
+## pmOS non-free repo
+
+https://gitlab.com/xc-racer99/pmaports/-/tree/52109ccb2f8fe50e91108c053493f24ed833f5ca/non-free/sgx-ddk-um (`sgx-v2` branch)
