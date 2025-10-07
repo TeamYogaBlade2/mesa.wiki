@@ -76,6 +76,8 @@ https://github.com/Alucowie/telltile
 
 https://gitlab.com/postmarketOS/pmaports/-/issues/262
 
+https://gitlab.com/postmarketOS/pmaports/-/issues/1316
+
 ### Wayland utilizing Android GPU drivers on glibc based systems, Part 1
 
 https://mer-project.blogspot.com/2013/04/wayland-utilizing-android-gpu-drivers.html
