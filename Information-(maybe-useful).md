@@ -89,3 +89,7 @@ https://gitlab.com/xc-racer99/pmaports/-/tree/52109ccb2f8fe50e91108c053493f24ed8
 ## Group: PowerVR drivers
 
 https://libreplanet.org/wiki/Group:PowerVR_drivers
+
+## Reverse-Engineered Datasheet PowerVR SGX544 Documentation
+
+https://app.readthedocs.org/projects/pvrsgx-hwdoc/downloads/pdf/latest/
