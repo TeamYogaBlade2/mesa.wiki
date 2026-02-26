@@ -93,3 +93,7 @@ https://libreplanet.org/wiki/Group:PowerVR_drivers
 ## Reverse-Engineered Datasheet PowerVR SGX544 Documentation
 
 https://app.readthedocs.org/projects/pvrsgx-hwdoc/downloads/pdf/latest/
+
+## sunxi
+
+https://linux-sunxi.org/SGX544MP/ReverseEngineering
