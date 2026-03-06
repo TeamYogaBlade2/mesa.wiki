@@ -34,7 +34,8 @@ https://codeberg.org/Garnet/sgx540-reversing (mirror: https://github.com/externa
 
 https://github.com/mobiaqua/mesa-sgx
 
-https://gitlab.freedesktop.org/StaticRocket/mesa (mirror: https://github.com/external-mirrors/mesa-powervr/tree/powervr/24.0.1)
+https://gitlab.freedesktop.org/StaticRocket/mesa (mirror: https://github.com/external-mirrors/mesa-powervr/tree/powervr/24.0.1, https://github.com/TexasInstruments/mesa)
+ (https://software-dl.ti.com/processor-sdk-linux/esd/AM57X/11_01_02_01/exports/docs/linux/Foundational_Components/Graphics/SGX/Build_Guide.html)
 
 https://github.com/xc-racer99/mesa-pvr (https://gitlab.com/postmarketOS/pmaports/-/merge_requests/1868)
 
