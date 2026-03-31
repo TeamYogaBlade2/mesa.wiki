@@ -818,3 +818,4 @@ opcode "DEPTHF" [USP_OPCODE 74=0x4a ]
 	[SupportsNoSched]
 	[CanUseExtSrc0Banks]
 
+http://lkcl.net/powervr/sgx/USSE_ISA.txt
