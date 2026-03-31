@@ -98,3 +98,7 @@ https://app.readthedocs.org/projects/pvrsgx-hwdoc/downloads/pdf/latest/
 ## sunxi
 
 https://linux-sunxi.org/SGX544MP/ReverseEngineering
+
+## GNU
+
+https://web.archive.org/web/20140407013725/http://powervr.gnu.org.ve/doku.php
