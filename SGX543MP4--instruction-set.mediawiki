@@ -15105,5 +15105,3 @@ opcode2:
 <source lang="asm">
 
 </source>
-
-[[Category:Devices]]
