@@ -102,3 +102,10 @@ https://linux-sunxi.org/SGX544MP/ReverseEngineering
 ## GNU
 
 https://web.archive.org/web/20140407013725/http://powervr.gnu.org.ve/doku.php
+
+## something
+
+- https://github.com/reMESA-devgroup/reMESA
+- https://github.com/ishad0w/poulsback
+- https://github.com/OrchardLinux/linux/tree/f92bf77f3c27656ca02cb3418bbdcb3624f13bc4/drivers/gpu/drm/imagination
+- https://github.com/The1TrueJoe/powervr_sgx
